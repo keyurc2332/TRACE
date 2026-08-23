@@ -216,7 +216,7 @@ for i, (_, row) in enumerate(phase_table.iterrows()):
 
 st.markdown("---")
 st.caption(
-    "TRACE V1 - weakend build. Evolution score weights (0.5 semantic shift + "
+    "TRACE V1 - weekend build. Evolution score weights (0.5 semantic shift + "
     "0.3 cluster transition + 0.2 novelty) are a documented heuristic, not a "
     "validated metric. See README.md for full methodology and known limitations."
 )
