@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/processed/*.pkl
+
+# Ignore generated report CSVs (regenerable from the pipeline)...
+outputs/reports/*
+# ...but keep the figures the README embeds - GitHub can't render images
+# that were never committed. Ignore everything in figures/ by default, then
+# explicitly un-ignore the specific PNGs referenced in README.md.
+outputs/figures/*
+!outputs/figures/shift_score_glove.png
+!outputs/figures/phase_timeline_glove.png
+!outputs/figures/semantic_map_glove.png
+!outputs/figures/shift_score_sbert.png
+!outputs/figures/phase_timeline_sbert.png
+!outputs/figures/semantic_map_sbert.png
+
+.ipynb_checkpoints/
+.DS_Store
